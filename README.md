@@ -1,7 +1,7 @@
 # Awesome SQLAlchemy with stars
 
 .. image:: <https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg>
-:target: <https://github.com/sindresorhus/awesome> ⭐ 544,930 | 🐛 103 | 📅 2026-09-02
+:target: <https://github.com/sindresorhus/awesome> ⭐ 545,565 | 🐛 102 | 📅 2026-09-02
 
 A curated list of awesome extra libraries and resources for SQLAlchemy\_.  Inspired by
 awesome-python\_.  (See also other `awesome lists`\_\_!)
@@ -10,8 +10,8 @@ Licensed under a `Creative Commons Attribution-ShareAlike 4.0 International
 License`\_\_.
 
 .. \_SQLAlchemy: <https://www.sqlalchemy.org/>
-.. \_awesome-python: <https://github.com/vinta/awesome-python> ⭐ 337,973 | 🐛 19 | 🌐 Python | 📅 2026-11-28
-\_\_ <https://github.com/sindresorhus/awesome> ⭐ 544,930 | 🐛 103 | 📅 2026-09-02
+.. \_awesome-python: <https://github.com/vinta/awesome-python> ⭐ 338,228 | 🐛 19 | 🌐 Python | 📅 2026-11-28
+\_\_ <https://github.com/sindresorhus/awesome> ⭐ 545,565 | 🐛 102 | 📅 2026-09-02
 \_\_ <https://creativecommons.org/licenses/by-sa/4.0/>
 
 .. contents:: Table of Contents
@@ -58,7 +58,7 @@ vdm\_
 Versioned domain model. Python library for revisioning/versioning of databases.
 
 .. \_bemi-sqlalchemy: <https://github.com/BemiHQ/bemi-sqlalchemy> ⭐ 7 | 🐛 2 | 🌐 Python | 📅 2025-07-04
-.. \_django-mptt: <https://github.com/django-mptt/django-mptt/> ⭐ 2,967 | 🐛 0 | 🌐 Python | 📅 2026-11-21
+.. \_django-mptt: <https://github.com/django-mptt/django-mptt/> ⭐ 2,968 | 🐛 0 | 🌐 Python | 📅 2026-11-21
 .. \_SQLAlchemy-Continuum: <https://sqlalchemy-continuum.readthedocs.io/>
 .. \_sqlalchemy\_mptt: <https://sqlalchemy-mptt.readthedocs.io/>
 .. \_SQLAlchemy-ORM-tree: <https://sqlalchemy-orm-tree.readthedocs.io/>
@@ -248,7 +248,7 @@ pgai allows to easily create vector embeddings for sqlalchemy models
 and takes care of any synchronization effort. Built on top of postgres
 and pgvector.
 
-.. \_pgvector-python: <https://github.com/pgvector/pgvector-python> ⭐ 1,548 | 🐛 12 | 🌐 Python | 📅 2026-11-05
+.. \_pgvector-python: <https://github.com/pgvector/pgvector-python> ⭐ 1,548 | 🐛 13 | 🌐 Python | 📅 2026-11-05
 .. \_pgai: <https://github.com/timescale/pgai/blob/main/docs/vectorizer/python-integration.md> ⚠️ Archived
 
 ## Internationalizations
@@ -292,7 +292,7 @@ Integrates with Flask-SQLAlchemy.
 .. \_flask\_debugtoolbar: <https://github.com/flask-debugtoolbar/flask-debugtoolbar>
 .. \_pyramid\_debugtoolbar: <https://github.com/Pylons/pyramid_debugtoolbar> ⭐ 95 | 🐛 40 | 🌐 Python | 📅 2026-11-27
 .. \_SQLTap: <https://github.com/inconshreveable/sqltap> ⭐ 362 | 🐛 10 | 🌐 Python | 📅 2023-05-31
-.. \_nplusone: <https://github.com/jmcarp/nplusone> ⭐ 1,069 | 🐛 23 | 🌐 Python | 📅 2022-11-25
+.. \_nplusone: <https://github.com/jmcarp/nplusone> ⭐ 1,070 | 🐛 23 | 🌐 Python | 📅 2022-11-25
 
 ## Query helpers
 
@@ -302,11 +302,11 @@ This library implements keyset-based paging for SQLAlchemy (both ORM and core).
 This library has been tested with PostgreSQL and MariaDB/MySQL.
 It should work with other SQLAlchemy-supported databases to provided they support `row(` syntax.
 
-.. \_sqlakeyset: <https://github.com/djrobstep/sqlakeyset> ⭐ 394 | 🐛 3 | 🌐 Python | 📅 2026-11-03
+.. \_sqlakeyset: <https://github.com/djrobstep/sqlakeyset> ⭐ 394 | 🐛 3 | 🌐 Python | 📅 2026-11-30
 
 ## Recipes
 
-* <https://github.com/sqlalchemy/sqlalchemy/wiki/UsageRecipes> ⭐ 12,315 | 🐛 223 | 🌐 Python | 📅 2026-11-24
+* <https://github.com/sqlalchemy/sqlalchemy/wiki/UsageRecipes> ⭐ 12,314 | 🐛 220 | 🌐 Python | 📅 2026-11-30
 
 ## Serialization and deserialization
 
@@ -321,7 +321,7 @@ SQLAlchemy extension for interacting models with python dictionary.
 
 .. \_marshmallow: <https://marshmallow.readthedocs.io/>
 .. \_marshmallow-sqlalchemy: <https://marshmallow-sqlalchemy.readthedocs.io/>
-.. \_pydantic: <https://github.com/samuelcolvin/pydantic> ⭐ 29,739 | 🐛 657 | 🌐 Python | 📅 2026-11-29
+.. \_pydantic: <https://github.com/samuelcolvin/pydantic> ⭐ 29,759 | 🐛 656 | 🌐 Python | 📅 2026-11-29
 .. \_sqlalchemy-dict: <https://github.com/meyt/sqlalchemy-dict> ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2020-03-12
 
 ## Testing
@@ -344,7 +344,7 @@ analysis on migration files.
 
 .. \_charlatan: <https://github.com/uber/charlatan> ⚠️ Archived
 .. \_factory\_boy: <https://github.com/FactoryBoy/factory_boy> ⭐ 3,809 | 🐛 218 | 🌐 Python | 📅 2026-01-01
-.. \_mixer: <https://github.com/klen/mixer> ⭐ 952 | 🐛 44 | 🌐 Python | 📅 2026-11-23
+.. \_mixer: <https://github.com/klen/mixer> ⭐ 952 | 🐛 54 | 🌐 Python | 📅 2026-11-30
 .. \_pytest-mrt: <https://github.com/croc100/pytest-mrt> ⭐ 7 | 🐛 1 | 🌐 Python | 📅 2026-10-26
 
 ## Thin Abstractions
@@ -378,7 +378,7 @@ simple API. It writes SQL so you don't have to, and it easily bolts onto
 existing database infrastructure via SQLAlchemy.
 
 .. \_Dataset: <https://dataset.readthedocs.io/>
-.. \_RDFLib: <https://github.com/RDFLib/rdflib> ⭐ 2,569 | 🐛 378 | 🌐 Python | 📅 2026-11-29
+.. \_RDFLib: <https://github.com/RDFLib/rdflib> ⭐ 2,569 | 🐛 379 | 🌐 Python | 📅 2026-11-30
 .. \_rdflib-sqlalchemy: <https://github.com/RDFLib/rdflib-sqlalchemy> ⭐ 161 | 🐛 13 | 🌐 Python | 📅 2026-10-11
 .. \_PugSQL: <https://pugsql.org/>
 .. \_SQLSoup: <https://sqlsoup.readthedocs.io/>
@@ -495,10 +495,10 @@ without worrying about opening or closing it when it’s not necessary.
 .. \_pyramid\_sqlalchemy: <https://pyramid-sqlalchemy.readthedocs.io/>
 .. \_sacrud: <https://sacrud.readthedocs.io/>
 .. \_SQLA-wrapper: <https://github.com/jpscaletti/sqla-wrapper> ⚠️ Archived
-.. \_webargs: <https://github.com/marshmallow-code/webargs> ⭐ 1,409 | 🐛 12 | 🌐 Python | 📅 2026-11-29
+.. \_webargs: <https://github.com/marshmallow-code/webargs> ⭐ 1,410 | 🐛 12 | 🌐 Python | 📅 2026-11-30
 .. \_Zope: <https://www.zope.org/>
 .. \_zope.sqlalchemy: <https://pypi.org/project/zope.sqlalchemy/>
-.. \_context-async-sqlalchemy: <https://github.com/krylosov-aa/context-async-sqlalchemy> ⭐ 63 | 🐛 6 | 🌐 Python | 📅 2026-06-14
+.. \_context-async-sqlalchemy: <https://github.com/krylosov-aa/context-async-sqlalchemy> ⭐ 62 | 🐛 6 | 🌐 Python | 📅 2026-06-14
 
 Other
 .....
@@ -516,9 +516,9 @@ sqlalchemy\_mixins\_
 A set of well-tested mixins that brings Active Record, Django-like queries, nested eager load and beauty **repr** to your SQLAlchemy.
 
 .. \_paginate\_sqlalchemy: <https://github.com/Pylons/paginate_sqlalchemy> ⭐ 44 | 🐛 2 | 🌐 Python | 📅 2020-03-23
-.. \_sandman2: <https://github.com/jeffknupp/sandman2> ⭐ 2,040 | 🐛 45 | 🌐 Python | 📅 2026-11-23
+.. \_sandman2: <https://github.com/jeffknupp/sandman2> ⭐ 2,040 | 🐛 45 | 🌐 Python | 📅 2026-11-30
 .. \_sqlalchemy\_mixins: <https://github.com/absent1706/sqlalchemy-mixins> ⭐ 785 | 🐛 28 | 🌐 Python | 📅 2024-09-08
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
